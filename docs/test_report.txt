@@ -1,0 +1,14 @@
+test_benchmark_protocol (test_algorithms.AlgorithmTests.test_benchmark_protocol) ... ok
+test_dstar_v5 (test_algorithms.AlgorithmTests.test_dstar_v5) ... ok
+test_grid_and_cost (test_algorithms.AlgorithmTests.test_grid_and_cost) ... ok
+test_guided_simulation (test_algorithms.AlgorithmTests.test_guided_simulation) ... ok
+test_lpa_v5 (test_algorithms.AlgorithmTests.test_lpa_v5) ... ok
+test_priority_queue (test_algorithms.AlgorithmTests.test_priority_queue) ... ok
+test_random_fixed_repair (test_algorithms.AlgorithmTests.test_random_fixed_repair) ... ok
+test_random_moving_dstar (test_algorithms.AlgorithmTests.test_random_moving_dstar) ... ok
+test_unreachable_then_restore (test_algorithms.AlgorithmTests.test_unreachable_then_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.026s
+
+OK

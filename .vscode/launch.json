@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"Demo D* Lite / LPA*","type":"debugpy","request":"launch","program":"${workspaceFolder}/main.py","console":"integratedTerminal"},{"name":"Benchmark quick","type":"debugpy","request":"launch","program":"${workspaceFolder}/run_all.py","args":["--quick"],"console":"integratedTerminal"}]}
